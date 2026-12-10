@@ -15,7 +15,14 @@
     .tl-card__media--square{aspect-ratio:1/1}
     .tl-card__media--duo{display:grid;grid-template-columns:1fr 1fr;gap:6px}
     .tl-card__media--duo img,.tl-card__media--duo video{width:100%;height:100%;object-fit:cover}
-    .tl-card__media--duo video{object-fit:contain;background:#F9FBFA}</style>
+    .tl-card__media--duo video{object-fit:contain;background:#F9FBFA}
+    .tl-card__rows{list-style:none;margin:16px 0 0;padding:0}
+    .tl-card__rows li{display:grid;grid-template-columns:4.2em minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;padding:11px 0;border-top:1px solid color-mix(in srgb,var(--ink-dim) 22%,transparent)}
+    .tl-card__rows b{font-family:var(--font-display);font-weight:800;font-size:17px;letter-spacing:-0.02em;white-space:nowrap}
+    .tl-card__rows span{font-size:14px;line-height:1.45;color:var(--ink-soft)}
+    .tl-card__rows .tl-card__link{white-space:nowrap}
+    .tl-card__rowlinks{display:flex;gap:12px}
+    @media(max-width:520px){.tl-card__rows li{grid-template-columns:3.6em minmax(0,1fr)}.tl-card__rows li>a,.tl-card__rowlinks{grid-column:2}}</style>
 </head>
 <body>
 
@@ -209,10 +216,13 @@
           <div class="tl-card__text">
             <span class="tl-card__kind">AI tools that sell</span>
             <h3 class="tl-card__title">AI built around real business problems.</h3>
-            <p class="tl-card__tldr">An HR diagnostic for sales, an app that turns the CEO’s voice notes into posts, and 14+ agents for writing, design and video.</p>
             <p class="tl-card__sub">Aptus · Head of Marketing</p>
-            <ul class="tl-card__kpis"><li><b>300</b><span>Diagnostic responses,<br/>each one a lead</span></li><li><b>4 → 1</b><span>A team’s work,<br/>done by one person</span></li></ul>
-            <div class="tl-card__actions"><a class="tl-card__link" href="https://diagnostico.somosaptus.com.br" rel="noopener" target="_blank">See the diagnostic ↗</a><a class="tl-card__link" href="https://youtu.be/xqopLJuvhqQ" rel="noopener" target="_blank">FeitosDe, the podcast I produced ↗</a><a class="tl-card__link" href="https://www.linkedin.com/posts/o-caf%C3%A9-com-notas-nasceu-para-reunir-lideran%C3%A7as-ugcPost-7530734098617724928-rP0v/" rel="noopener" target="_blank">Event film, edited with AI ↗</a></div>
+            <ul class="tl-card__rows">
+              <li><b>300</b><span>HR diagnostic used to open sales. Every response is a lead.</span><a class="tl-card__link" href="https://diagnostico.somosaptus.com.br" rel="noopener" target="_blank">See it ↗</a></li>
+              <li><b>4 → 1</b><span>14+ AI agents for writing, design and video editing. The work of a team of four, done by one.</span></li>
+              <li><b>App</b><span>Turns the CEO’s voice notes into posts.</span></li>
+              <li><b>Video</b><span>FeitosDe podcast, which I produce, and event films edited with AI.</span><span class="tl-card__rowlinks"><a class="tl-card__link" href="https://youtu.be/xqopLJuvhqQ" rel="noopener" target="_blank">Podcast ↗</a><a class="tl-card__link" href="https://www.linkedin.com/posts/o-caf%C3%A9-com-notas-nasceu-para-reunir-lideran%C3%A7as-ugcPost-7530734098617724928-rP0v/" rel="noopener" target="_blank">Film ↗</a></span></li>
+            </ul>
           </div>
         </article>
       </li>
